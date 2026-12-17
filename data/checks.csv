@@ -12402,3 +12402,4 @@ utc,madrid,dia_semana,objetivo,resultado,huecos_libres,ultimo_dia_agenda,error
 2026-12-17 22:01,2026-12-17 23:01,jue,A,ok,0,2026-12-20,
 2026-12-17 22:10,2026-12-17 23:10,jue,A,ok,0,2026-12-20,
 2026-12-17 22:20,2026-12-17 23:20,jue,A,ok,0,2026-12-20,
+2026-12-17 22:31,2026-12-17 23:31,jue,A,error,,,<urlopen error timed out>
