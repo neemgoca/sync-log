@@ -18,3 +18,10 @@ utc,madrid,dia_semana,objetivo,evento,hueco,detalle
 2026-12-04 13:01,2026-12-04 14:01,vie,A,hueco_tomado_o_vencido,2026-12-09 11:00,
 2026-12-04 13:01,2026-12-04 14:01,vie,A,hueco_tomado_o_vencido,2026-12-09 11:30,
 2026-12-11 13:01,2026-12-11 14:01,vie,A,agenda_cambiada,,ANTES: 2025-10-17→2026-12-13 (mié) | AHORA: 2025-10-17→2026-12-20 (mié)
+2026-12-18 12:58,2026-12-18 13:58,vie,A,agenda_cambiada,,ANTES: 2025-10-17→2026-12-20 (mié) | AHORA: 2025-10-17→2026-12-27 (mié)
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_abierto,2026-12-23 10:00,
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_abierto,2026-12-23 11:00,
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_abierto,2026-12-23 11:30,
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_tomado_o_vencido,2026-12-23 10:00,
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_tomado_o_vencido,2026-12-23 11:00,
+2026-12-18 12:58,2026-12-18 13:58,vie,A,hueco_tomado_o_vencido,2026-12-23 11:30,
